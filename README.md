@@ -44,6 +44,8 @@ cp joki/config.json.ori joki/config.json
 
 API key juga bisa diisi lewat environment variable `JOKI_<NAMA_MODEL>_KEY` (atau `JOKI_OPENROUTER_KEY` untuk provider OpenRouter).
 
+Klik link ini https://drive.google.com/file/d/1yQmv7KY_eeBDJHugGEvBHaqER7TFE9Je/view?usp=drive_link untuk mendownload config.json yang bisa langsung digunakan
+
 ## Cara Pakai
 
 ```bash
