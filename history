@@ -1,0 +1,36 @@
+
+# 2026-12-24 15:47:36.590036
++/model nemotron-3.5-super-vl-120b-a12b-nvidia
+
+# 2026-12-24 15:47:39.591649
++pwd
+
+# 2026-12-24 15:50:20.457869
++/model nemotron-3.5-super-vl-120b-a12b-nvidia
+
+# 2026-12-24 15:50:23.025694
++pwd
+
+# 2026-12-24 15:50:38.247398
++/resume 
+
+# 2026-12-24 15:50:46.147752
++/sessions 
+
+# 2026-12-24 15:51:07.163512
++/resume 3
+
+# 2026-12-24 15:51:23.428773
++lanjutkan perbaikan /home/budi/joki/joki/tui.py
+
+# 2026-12-24 15:53:38.856297
++kenapa loop berulang-ulang?
+
+# 2026-12-24 17:19:51.238470
++ada temuan yaitu Dependency Graph Analysis Berbasis Regex, Bukan AST
++ - tools/deps.py membangun dependency graph via regex import parsing. Untuk Python ini cukup andal, tapi untuk JavaScript/TypeScript yang punya dynamic require(), conditional imports, atau barrel exports, hasilnya bisa tidak akurat. tree-sitter sudah ada di ast_parser.py tapi belum digunakan oleh deps.py. Ini berarti impact_analysis bisa melewatkan dependensi atau memasukkan false positives.
++
++
+
+# 2026-12-24 17:22:17.453965
++/keluar
